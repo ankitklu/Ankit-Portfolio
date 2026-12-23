@@ -4,6 +4,7 @@ import { scroll, setTint } from "./three/scroll";
 import { usePrefersReducedMotion, useMedia, useSmoothScroll, useWebGL } from "./hooks/hooks";
 import { Preloader, Nav, Rail, Cursor, CommandPalette, Footer } from "./components/Chrome";
 import Hero from "./components/Hero";
+import Recommendations from "./components/Recommendations";
 import About from "./components/About";
 import Journey from "./components/Journey";
 import { Experience, Education } from "./components/Experience";
@@ -84,6 +85,7 @@ export default function App() {
       <Rail />
       <main id="main">
         <Hero />
+        <Recommendations />
         <About />
         <Journey />
         <Experience />

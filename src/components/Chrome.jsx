@@ -9,6 +9,7 @@ import { CheckIcon, SearchIcon, ArrowUpRight } from "./Icons";
 // Every section on the page, in order. `nav` = shown in the top bar.
 export const SECTIONS = [
   { id: "hero", label: "Top" },
+  { id: "recommendations", label: "Recommendations", rail: "Kind words" },
   { id: "about", label: "About", nav: true },
   { id: "journey", label: "Journey", nav: true },
   { id: "experience", label: "Experience", nav: true },
@@ -188,7 +189,7 @@ export function Rail() {
         {SECTIONS.map((s, i) => (
           <li key={s.id} className={i === idx ? "is-active" : i < idx ? "is-past" : ""}>
             <a href={`#${s.id}`} onClick={(e) => (e.preventDefault(), scrollToId(s.id))} aria-label={s.label}>
-              <span className="rail__label">{s.label}</span>
+              <span className="rail__label">{s.rail ?? s.label}</span>
               <span className="rail__dot" />
             </a>
           </li>

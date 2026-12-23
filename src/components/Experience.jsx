@@ -1,5 +1,7 @@
-import { experience, education, certifications, kindWords } from "../data/profile";
+import { experience, education, certifications, recommendations } from "../data/profile";
 import { Chip, CountUp, Reveal, SectionHead } from "./ui";
+
+const professor = recommendations.find((r) => r.id === "dinesh");
 
 export function Experience() {
   return (
@@ -106,10 +108,10 @@ export function Education() {
           </Reveal>
 
           <Reveal as="figure" className="quote" delay={0.1}>
-            <blockquote>“{kindWords.quote}”</blockquote>
+            <blockquote>“{professor.text.join(" ")}”</blockquote>
             <figcaption>
-              <strong>{kindWords.who}</strong>
-              <span className="mono">{kindWords.role}</span>
+              <strong>{professor.name}</strong>
+              <span className="mono">{professor.role}</span>
             </figcaption>
           </Reveal>
         </div>

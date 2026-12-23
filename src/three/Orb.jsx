@@ -125,7 +125,7 @@ export default function Orb({ mobile, reduced }) {
 
     // As the camera closes in, let the planet sink into the background so the
     // text it flies over stays readable. It never goes fully dark: About still sits on it.
-    const fade = 1 - 0.78 * THREE.MathUtils.smoothstep(scroll.u, 0.008, 0.065);
+    const fade = 1 - 0.82 * THREE.MathUtils.smoothstep(scroll.u, 0.004, 0.032);
     orbMat.uniforms.uFade.value = fade;
     coronaMat.uniforms.uFade.value = fade;
     ringMat.uniforms.uFade.value = fade;

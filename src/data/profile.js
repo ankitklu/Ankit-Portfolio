@@ -25,6 +25,7 @@ export const links = {
   leetcode: "https://leetcode.com/u/ankitkm1015/",
   x: "https://x.com/ANKITKM32823",
   codechef: "https://www.codechef.com/users/ankit32823",
+  linkedinRecommendations: "https://www.linkedin.com/in/ankitkumarmishra060702/details/recommendations/",
   podcast: "https://www.youtube.com/watch?v=KKjFW3inwI8",
   // ── Wavy store listings ────────────────────────────────────────────────────
   // I could not find the public store URLs, so these are empty on purpose.
@@ -267,9 +268,82 @@ export const certifications = [
   { name: "React.js", by: "Coursera" },
 ];
 
-export const kindWords = {
-  quote:
-    "I met Ankit as a Peer Mentor for the course which I have handled. He is much proactive with good leadership qualities. His skillsets speak about his interest and involvement towards learning emerging technologies.",
-  who: "Dr. Dinesh Kumar Anguraj",
-  role: "Associate Professor, KL University",
-};
+// Recommendations received on LinkedIn, newest first. The text is copied exactly as the
+// authors wrote it (including their wording and punctuation); only the job titles are
+// shortened. Each string in `text` is one paragraph. Snapshot: December 2026.
+export const recommendations = [
+  {
+    id: "pratham",
+    name: "Pratham Sharma",
+    role: "SWE 1 @ Cyble (YC W21) · ex-Zomato",
+    relation: "Mentor",
+    date: "Sep 18, 2026",
+    text: [
+      "Ankit is a strong problem solver with excellent DSA and algorithmic skills. What stands out is his curiosity and constant drive to learn, take on challenging problems, and deliver impactful solutions. I’m confident enough he’ll be a great addition to any engineering team to deliver high impactful things !!!!",
+    ],
+  },
+  {
+    id: "karthik",
+    name: "Karthik Pindi",
+    role: "Analog Layout Intern @ Texas Instruments",
+    relation: "Managed Ankit directly",
+    date: "Aug 6, 2025",
+    text: [
+      "I had the pleasure of working with Ankit on the LaundryVan application, where he showcased exceptional skills in both development and problem-solving. Ankit is not only technically strong but also brings a sharp competitive programming mindset that makes him stand out.",
+      "He consistently delivers clean, efficient code and takes ownership of his tasks with full responsibility. His ability to quickly understand complex problems and implement effective solutions was a huge asset to our team.",
+      "Ankit is a reliable, driven, and talented individual. I look forward to collaborating on more projects with him in the future.",
+    ],
+  },
+  {
+    id: "mitesh",
+    name: "Mitesh Paliwal",
+    role: "Backend Developer · Intern @ Aximos",
+    relation: "Worked with Ankit on the same team",
+    date: "Aug 4, 2025",
+    text: [
+      "It was my pleasure to collaborate with Ankit Kumar Mishra on a comprehensive web project for various clients. Ankit was a pivotal team member, showcasing exceptional skills in both front-end and back-end development. His dedication to learning and his agility in quickly adapting to new technologies were instrumental to our success.",
+      "Beyond his technical expertise, Ankit is an incredibly reliable and punctual professional. He has a strong grasp of data structures and algorithms, which he applies effectively in his work. He consistently delivered on his promises, and his positive, enthusiastic attitude made him a great partner to work with.",
+      "I highly recommend Ankit for his technical acumen and professional integrity.",
+    ],
+  },
+  {
+    id: "kunal",
+    name: "Kunal Shaw",
+    role: "SDE-1 @ Peepalco (Coinswitch & Lemonn)",
+    relation: "Managed Ankit directly",
+    date: "Feb 26, 2025",
+    text: [
+      "Ankit is dedicated, hardworking, and showcases strong problem-solving, presentation skills, and professionalism. He contributes by creating clear and understandable DSA content for LearnYard's DSA Page. He is punctual and maintains a strong work ethic.",
+    ],
+  },
+  {
+    id: "kamran",
+    name: "Md Kamran",
+    role: "Systems Engineer @ TCS",
+    relation: "Managed Ankit directly",
+    date: "Feb 26, 2025",
+    text: [
+      "Ankit reported to me and consistently demonstrated dedication and hard work. His problem-solving abilities and presentation skills were impressive throughout his tenure. He was punctual in attending meetings and maintained a professional approach to his responsibilities. I highly recommend Ankit for any software development role.",
+    ],
+  },
+  {
+    id: "tippu",
+    name: "Tippu Sulthan",
+    role: "MHLS Advisor @ Amazon",
+    relation: "Senior to Ankit, not his direct manager",
+    date: "Sep 14, 2024",
+    text: [
+      "I Highly Recommend Ankit as a passionate software developer. Their exceptional problem-solving skills and eagerness to learn made him an invaluable asset to the team.",
+    ],
+  },
+  {
+    id: "dinesh",
+    name: "Dr. Dinesh Kumar Anguraj",
+    role: "Associate Professor, KL University · SMIEEE",
+    relation: "Mentor",
+    date: "Jan 21, 2024",
+    text: [
+      "I met Ankit as a Peer Mentor for the course which I have handled, he is much proactive with Good Leadership qualities. His skillsets speaks about his interest and involvement towards learning emerging technologies. All the best Ankit!",
+    ],
+  },
+];

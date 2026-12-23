@@ -1,10 +1,11 @@
 import { useEffect, useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
-import { profile, heroStats, links } from "../data/profile";
+import { profile, heroStats, links, recommendations } from "../data/profile";
 import { BOOT_DELAY } from "../lib/boot";
 import { scrollToId } from "../lib/scrollTo";
 import { EASE, CountUp } from "./ui";
 import { ArrowDown } from "./Icons";
+import { initials } from "./Recommendations";
 
 /** Types and deletes the words after “I build …”. Static first word for reduced motion. */
 function Typer({ words }) {
@@ -81,6 +82,24 @@ export default function Hero() {
           </span>
         </h1>
 
+        <motion.button
+          type="button"
+          className="hero__recs"
+          onClick={() => scrollToId("recommendations")}
+          {...fade(0.5)}
+        >
+          <span className="hero__recs-faces" aria-hidden="true">
+            {recommendations.slice(0, 4).map((r) => (
+              <i key={r.id}>{initials(r.name)}</i>
+            ))}
+          </span>
+          <span>
+            <strong>{recommendations.length} recommendations</strong>
+            <span className="hero__recs-sub"> from mentors, managers &amp; teammates</span>
+          </span>
+          <ArrowDown className="hero__recs-arrow" />
+        </motion.button>
+
         <motion.p className="hero__lede" {...fade(0.6)}>
           Software engineer at <strong>Rupeek</strong>. I build <Typer words={profile.buildWords} /> — and, on my own
           time, <button type="button" className="inline-link" onClick={() => scrollToId("wavy")}>Wavy</button>, a dating app
@@ -116,11 +135,11 @@ export default function Hero() {
       <motion.button
         type="button"
         className="hero__scroll mono"
-        onClick={() => scrollToId("about")}
+        onClick={() => scrollToId("recommendations")}
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: d + 1.4, duration: 1 }}
-        aria-label="Scroll to the About section"
+        aria-label="Scroll to the recommendations"
       >
         <i aria-hidden="true" />
         Scroll to travel

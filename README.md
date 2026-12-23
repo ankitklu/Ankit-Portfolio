@@ -29,11 +29,12 @@ Everything on the page is data, so updating the site means editing two files:
 
 | File | What is in it |
 | --- | --- |
-| `src/data/profile.js` | name, links, hero stats, the 14-step journey, experience, education, certifications, kind words |
+| `src/data/profile.js` | name, links, hero stats, the 14-step journey, experience, education, certifications, LinkedIn recommendations (`recommendations`, shown in full right under the hero) |
 | `src/data/work.js` | projects, "also shipped", skills, hackathon, LeetCode snapshot, learning repos, X post, podcast |
 
 ### Things to fill in
 
+- **Recommendations** are a snapshot of LinkedIn from December 2026, copied verbatim. When you get a new one, add an entry at the top of `recommendations` in `src/data/profile.js` (one string per paragraph in `text`).
 - **Wavy store links**: set `links.wavyAppStore` and `links.wavyPlayStore` in `src/data/profile.js`. Until then the two store buttons render as non-clickable.
 - **Résumé**: `profile.resumeUrl` points at the old short link. `public/Ankit_resume.pdf` is also out of date.
 - **Private projects**: LeetBuddy-AI and LogiCopilot are marked `visibility: "private"`, so the cards show "Private repository" instead of a dead link. Flip it once they are public.
